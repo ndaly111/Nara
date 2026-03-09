@@ -14,6 +14,7 @@ This repository contains the documentation needed to build and configure a Share
 | [Metadata Schema](docs/metadata-schema.md) | Column definitions for each document library |
 | [Permissions Matrix](docs/permissions-matrix.md) | Role-based access control per records series |
 | [Retention Schedule](docs/retention-schedule.md) | File plan mapping records series to NARA-approved schedule items |
+| [Compliance Checklist](docs/compliance-checklist.md) | Implementation tracking checklist for NARA compliance |
 
 ## Compliance Summary
 
